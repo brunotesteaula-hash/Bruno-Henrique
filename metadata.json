@@ -1,0 +1,6 @@
+{
+  "name": "CV Matador IA",
+  "description": "Crie currículos matadores otimizados para ATS a partir do seu LinkedIn ou currículo antigo com o poder da Inteligência Artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

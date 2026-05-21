@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Group to scale and center within safe 66dp zone -->
+    <group 
+        android:translateX="10.0" 
+        android:translateY="10.0"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+        
+        <!-- Document Sheet Base represent CV -->
+        <path
+            android:pathData="M30,24 h36 a4,4 0 0 1 4,4 v52 a4,4 0 0 1 -4,4 h-36 a4,4 0 0 1 -4,-4 v-52 a4,4 0 0 1 4,-4 z"
+            android:fillColor="#1E3A8A"/>
+            
+        <!-- Document Text lines -->
+        <path
+            android:pathData="M36,36 h16"
+            android:strokeColor="#93C5FD"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"/>
+            
+        <path
+            android:pathData="M36,46 h24"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"/>
+            
+        <path
+            android:pathData="M36,54 h24"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"/>
+            
+        <path
+            android:pathData="M36,62 h18"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"/>
+            
+        <!-- Golden Star on Top representing "A+" level CV -->
+        <path
+            android:pathData="M24,20 l1.5,3.5 l3.5,1.5 l-3.5,1.5 l-1.5,3.5 l-1.5,-3.5 l-3.5,-1.5 l3.5,-1.5 z"
+            android:fillColor="#FBBF24"/>
+            
+        <!-- Rocket representing Career Boost Launch (placed as active foreground) -->
+        <!-- Rocket Engine trail -->
+        <path
+            android:pathData="M64,74 l3,6 l3,-6 z"
+            android:fillColor="#EF4444"/>
+            
+        <!-- Rocket Body -->
+        <path
+            android:pathData="M61,50 c0,-14 6,-22 6,-22 c0,0 6,8 6,22 c0,6 -2,10 -6,10 c-4,0 -6,-4 -6,-10 z"
+            android:fillColor="#34D399"/>
+            
+        <!-- Rocket Wings -->
+        <path
+            android:pathData="M61,54 l-5,10 l5,-2 z"
+            android:fillColor="#047857"/>
+        <path
+            android:pathData="M73,54 l5,10 l-5,-2 z"
+            android:fillColor="#047857"/>
+            
+        <!-- Star sparkles around the boost -->
+        <path
+            android:pathData="M78,32 l1,2 l2,1 l-2,1 l-1,2 l-1,-2 l-2,-1 l2,-1 z"
+            android:fillColor="#FBBF24"/>
+    </group>
+</vector>
